@@ -19,6 +19,6 @@
 ***
 
 ## Navigation Drawer
-![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Navigation%20drawer.png)
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Navigation%20Drawer.png)
 
 ***
