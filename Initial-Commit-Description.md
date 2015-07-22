@@ -17,7 +17,9 @@ Not the UI portion but the backend (GeoFetching, etc.)
 
 Fixed/Polished the tiny details in the application
 
-After successful (mock) registration, the FireFeed becomes the starting screen.
+After successful (mock) registration, the FireFeed becomes the starting screen
+
+Clicking an item in the navigation drawer opens the corresponding activity except for the **Notification** item
 
 ***
 
