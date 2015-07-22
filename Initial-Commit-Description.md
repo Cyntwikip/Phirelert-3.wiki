@@ -1,7 +1,7 @@
 # **Initial Commit**
 
-## This is the optimized version of Phirelert-2 _(link below)_
-## www.github.com/Cyntwikip/Phirelert-2
+This is the optimized version of Phirelert-2 _(link below)_
+www.github.com/Cyntwikip/Phirelert-2
 
 **The previous version uses up to 180MB of RAM.**
 **This version is in the neighborhood of 30-50MB.**
