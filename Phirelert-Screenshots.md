@@ -3,3 +3,22 @@
 
 ***
 
+## Lookouts Screen
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Lookouts.png)
+
+***
+
+## Contacts Screen
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Contacts.png)
+
+***
+
+## Fire Feed Screen
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Fire_Feed.png)
+
+***
+
+## Navigation Drawer
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Navigation_drawer.png)
+
+***
