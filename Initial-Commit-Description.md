@@ -18,8 +18,8 @@ Fixed/Polished the tiny details in the application
 After successful (mock) registration, the FireFeed becomes the starting screen.
 
 Todo:
-Get contact details inside phone
-Internal Database 
-Text message
-Notifications
-Connect to server
+* Get contact details inside phone
+* Internal Database 
+* Text message
+* Notifications
+* Connect to server
