@@ -9,7 +9,7 @@ www.github.com/Cyntwikip/Phirelert-2
 ***
 
 Report Screen is removed because it needs a complete overhaul
-Not the UI portion but the backend (GeoFetching, etc.)
+Not the UI portion but the backend (Geofencing, etc.)
 
 * Added Navigation Drawer in FireFeed
 * Added Lookouts Screen (placeholder)
