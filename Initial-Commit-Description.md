@@ -21,6 +21,8 @@ After successful (mock) registration, the FireFeed becomes the starting screen
 
 Clicking an item in the navigation drawer opens the corresponding activity except for the **Notification** item
 
+Better UX
+
 ***
 
 Todo:
