@@ -27,3 +27,8 @@
 ![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Navigation%20Drawer.png)
 
 ***
+
+## Report Screen
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Report.png)
+
+***
