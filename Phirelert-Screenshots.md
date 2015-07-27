@@ -23,12 +23,22 @@
 
 ***
 
-## Navigation Drawer
-![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Navigation%20Drawer.png)
+## Settings
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Settings.png)
 
 ***
 
 ## Report Screen
 ![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Report.png)
+
+***
+
+## Send Report
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Send%20Report.png)
+
+***
+
+## Receive SMS
+![](https://github.com/Cyntwikip/Phirelert-3/blob/master/Documentation/Images/Receive%20SMS.jpg)
 
 ***
